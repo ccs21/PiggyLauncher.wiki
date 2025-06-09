@@ -20,14 +20,49 @@ Piggy Launcher는 UMPC사용자를 위한 게임 런쳐 프로그램 입니다.
 
 # 첫 실행
 ![image](https://github.com/user-attachments/assets/65cd6e20-b11f-41b8-999f-ffa4b80130df)
+
 처음 실행 시 게임패드의 맵핑을 진행 합니다.
 
 게임패드의 맵핑이 완료되면 런쳐를 사용할 준비가 끝납니다.
 
 ***
 
+# 조작방법
+Piggy Launcher는 키보드, 게임패드, 마우스(터치) 의 조작 체계를 제공합니다.
+
+## 키보드 조작 키 안내
+
+커서 이동 : W,A,S,D
+
+카테고리 이동 : Q,E
+
+선택ㆍ확인 : 엔터
+
+취소ㆍ닫기 : ESC
+
+라이브러리에서 게임 삭제 : X
+
+선택된 게임의 카테고리 설정 관리 : C
+
+## 게임패드 조작 키 안내
+
+커서 이동 : D-Pad 방향키
+
+카테고리 이동 : LB, RB
+
+선택ㆍ확인 : A
+
+취소ㆍ닫기 : B
+
+라이브러리에서 게임 삭제 : X
+
+선택된 게임의 카테고리 설정 관리 : Y
+
+***
+
 # 화면 구성
 ![image](https://github.com/user-attachments/assets/659af64c-aa4c-4aa6-b625-6a40cb683578)
+
 메인 화면은 크게 4단계로 나뉘어져 있습니다.
 
 ## **상단 영역**
@@ -41,6 +76,7 @@ Piggy Launcher는 UMPC사용자를 위한 게임 런쳐 프로그램 입니다.
 
 ## **알림 영역**
 ![image](https://github.com/user-attachments/assets/7d0d599e-4113-4be5-9bc7-c066d0a8ceb9)
+
 알림 영역은 평소에는 보이지 않습니다.
 
 알림으로 안내할 내용이 있을 경우에만 효과음과 함께 알림이 나타 납니다.
@@ -49,12 +85,14 @@ Piggy Launcher는 UMPC사용자를 위한 게임 런쳐 프로그램 입니다.
 
 # 설정 메뉴
 ![image](https://github.com/user-attachments/assets/80260090-4c4f-497b-beb6-ffc2b3af02c7)
+
 좌측 상단의 프로필 아이콘을 클릭 하면 설정 메뉴가 열립니다.
 
 게임 실행 이외의 대부분의 기능이 이곳에 있습니다.
 
 ## 프로필
 ![image](https://github.com/user-attachments/assets/30535898-279f-489d-9b22-777d90e263db)
+
 사용자 정보를 안내하는 메뉴 입니다.(현재 미구현)
 
 아직 미구현 상태로, 아무말이나 막 적혀 있는 부분 입니다.
@@ -65,6 +103,7 @@ Piggy Launcher는 UMPC사용자를 위한 게임 런쳐 프로그램 입니다.
 
 ## 게임 관리
 ![image](https://github.com/user-attachments/assets/15ca1b83-60d8-4e5b-b3c0-bfaf60dad5b1)
+
 런쳐의 라이브러리에 게임을 등록하는 메뉴 입니다.
 
 현재는 **게임 자동 등록** 과 **게임 수동 등록** 만 구현되어 있습니다.
@@ -74,12 +113,14 @@ Piggy Launcher는 UMPC사용자를 위한 게임 런쳐 프로그램 입니다.
 
 ## 카테고리 관리
 ![image](https://github.com/user-attachments/assets/3f9de047-738b-4da6-b6f5-fee91571ae38)
+
 카테고리를 등록, 수정 할 수 있는 메뉴 입니다.
 
 현재 카테고리를 등록하면 창이 프로필 창으로 전환되는 버그가 있습니다.(수정 예정)
 
 ## 런쳐 설정
 ![image](https://github.com/user-attachments/assets/dd811209-6a6a-4175-90e2-e117d69835e3)
+
 런쳐의 기능 설정을 하는 부분 입니다.
 ### 윈도우 시작 시 자동실행
 On으로 설정하면 시작 프로그램에 런쳐를 등록 합니다.
@@ -106,16 +147,19 @@ Off로 설정하면 시작프로그램에 등록된 런쳐 실행 정보를 삭�
 
 ## 프로그램 정보
 ![image](https://github.com/user-attachments/assets/4e76716e-f418-4477-8963-c471d763cd2f)
+
 프로그램의 라이선스 관련 정보를 안내합니다.
 
 ## 로그아웃
 ![image](https://github.com/user-attachments/assets/289fd15f-1240-4949-b6bc-3b5d93d1045f)
+
 미구현
 
 ***
 
 # 게임 자동 등록 메뉴
 ![image](https://github.com/user-attachments/assets/e02db0c2-0a71-42ed-9795-b6b147c4e1da)
+
 현재 스팀 / 에픽 / GOG / 스토브 4개의 플랫폼을 지원 합니다.
 
 원하는 플랫폼을 선택하고 검색을 하면, PC에 설치되어있는 게임을 검색해서 불러옵니다.
@@ -128,6 +172,7 @@ Off로 설정하면 시작프로그램에 등록된 런쳐 실행 정보를 삭�
 
 ## 스팀 게임 등록 방식
 ![image](https://github.com/user-attachments/assets/054225f1-393a-40c2-9f0c-0d272b9877de)
+
 스팀 게임을 선택 후 등록을 클릭하면 자동으로 게임을 라이브러리에 등록 합니다.
 
 이때 성인 인증이 필요한 게임의 경우 대기열에 넣고, 일반 게임만 등록 합니다.
@@ -173,5 +218,25 @@ GOG.COM은 성인 인증이 필요한 게임의 경우에도 성인 인증 없�
 
 마찬가지로 제공되는 정보가 없기 때문에 에픽 게임즈와 같은 방식으로 크롬 브라우저를 띄워서 게임 상점 페이지의 내용을 인식해서 자동으로 채워 넣습니다.
 
+스토브 역시 별도의 성인 인증 없이 성인용 게임의 상점 페이지에 접근이 가능 합니다.
 
+![image](https://github.com/user-attachments/assets/5b68a33e-ac38-48cb-8963-d2e8a66d94fa)
+
+다만, 안내문이 한번 출력 되는데, 이 때 계속을 클릭해 주고 게임 상세 페이지가 열리면 그대로 놔 두고 기다리면 됩니다.
+
+# 게임 수동 등록 메뉴
+![image](https://github.com/user-attachments/assets/dd63e22e-d562-431b-ab0f-0bc42619c33a)
+
+수동 등록 메뉴는 말 그대로 수동 등록을 할 수 있는, 게임의 실행파일 부터 이미지와 메타데이터를 전부 수동으로 등록하는 메뉴입니다.
+![image](https://github.com/user-attachments/assets/36811f8f-9998-4830-b4c4-37d810b83adc)
+
+다만, 편의를 위해 스팀 상점 검색 및 게임 상세 페이지를 크롬브라우저로 열어서
+
+![image](https://github.com/user-attachments/assets/9ec101f9-e9d6-459c-9c76-f799a3f42c09)
+
+내용을 인식, 각 필드에 자동으로 채워 넣는 기능을 탑재 했습니다.
+
+스팀 상점에서 검색이 안되거나 접근이 안되는 게임의 경우에는 데이터를 불러올 수 없습니다.(애초에 검색 결과에 안나옵니다.)
+
+***
 
