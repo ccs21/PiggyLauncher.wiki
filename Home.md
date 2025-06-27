@@ -327,14 +327,6 @@ GOG.COM은 성인 인증이 필요한 게임의 경우에도 성인 인증 없�
 
 ***
 
-# 업데이트
-![image](https://github.com/user-attachments/assets/7b1d8c93-dd2f-4396-8921-add42716b8cb)
-
-주요 구성요소의 버전 확인 및 업데이트를 할 수 있습니다.
-
-현재 버그가 많아 제대로 동작을 하지 않고 있습니다. 오동작 등으로 잘못된 알림을 푸시하는 경우도 있습니다.(수정중)
-
-
 ## 삭제
 ![image](https://github.com/user-attachments/assets/1eaa7fab-5702-4584-bbf6-c67e05b643f9)
 
@@ -349,4 +341,9 @@ GOG.COM은 성인 인증이 필요한 게임의 경우에도 성인 인증 없�
 ![image](https://github.com/user-attachments/assets/63eac723-824c-4766-b9b8-1b9f72364dc9)
 
 해당 게임의 카테고리 설정을 할 수 있습니다.
+***
 
+# 업데이트
+![image](https://github.com/user-attachments/assets/7b1d8c93-dd2f-4396-8921-add42716b8cb)
+
+주요 구성요소의 버전 확인 및 업데이트를 할 수 있습니다.
