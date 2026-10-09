@@ -1,75 +1,20 @@
-## 지속적으로 업데이트 중 입니다.
+# 서버와 API 학습 교재
 
-***
+가상의 Launcher Lab을 새로 만드는 독립 교재다. 운영 중인 제품의 서버 코드·주소·DB·인증값·로그를 사용하지 않는다. 로그인 없이도 공개 런처의 로컬 기능을 사용할 수 있다.
 
+## 읽는 순서
 
-# 목차
+1. [환경과 HTTP](01-%ED%99%98%EA%B2%BD%EA%B3%BC-HTTP): 두 터미널에서 서버·클라이언트 실행, 성공·실패 응답.
+2. [로그인과 세션](02-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EA%B3%BC-%EC%84%B8%EC%85%98): 발급·만료·로그아웃, 자신의 OAuth 앱으로 확장하는 절차.
+3. [공지와 큐](03-%EA%B3%B5%EC%A7%80%EC%99%80-%ED%81%90): SQLite 저장, 페이지 조회, 재시작해도 남는 수신 큐.
+4. [업데이트 API](04-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-API): 자신의 GitHub 릴리즈 조회, 버전·자산 선택, 무결성 검증.
+5. [Qt와 연결](05-Qt%EC%99%80-%EC%97%B0%EA%B2%B0): UI 스레드 경계, 취소, 오프라인·복귀 처리.
+6. [백업과 운영](06-%EB%B0%B1%EC%97%85%EA%B3%BC-%EC%9A%B4%EC%98%81): 실제 SQLite 백업·복원 실습, HTTPS와 배포 설계.
 
-# [001 처음 사용자](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90)
-- [Piggy Launcher](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#piggy-launcher)
-- [프리미엄 활성화?](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%ED%99%9C%EC%84%B1%ED%99%94)
-- [프리미엄 특전](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%ED%8A%B9%EC%A0%84)
-- [To Do](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#to-do)
-- [첫 실행](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EC%B2%AB-%EC%8B%A4%ED%96%89)
-- [조작방법](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EC%A1%B0%EC%9E%91%EB%B0%A9%EB%B2%95)
-- [키보드 조작 키 안내](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%A1%B0%EC%9E%91-%ED%82%A4-%EC%95%88%EB%82%B4)
-- [게임패드 조작 키 안내](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EA%B2%8C%EC%9E%84%ED%8C%A8%EB%93%9C-%EC%A1%B0%EC%9E%91-%ED%82%A4-%EC%95%88%EB%82%B4)
-- [화면 구성](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
-- [상단 영역](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EC%83%81%EB%8B%A8-%EC%98%81%EC%97%AD)
-- [중앙 컨텐츠 영역](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EC%A4%91%EC%95%99-%EC%BB%A8%ED%85%90%EC%B8%A0-%EC%98%81%EC%97%AD)
-- [하단 영역](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%ED%95%98%EB%8B%A8-%EC%98%81%EC%97%AD)
-- [알림 영역](https://github.com/ccs21/PiggyLauncher/wiki/001-%EC%B2%98%EC%9D%8C-%EC%82%AC%EC%9A%A9%EC%9E%90#%EC%95%8C%EB%A6%BC-%EC%98%81%EC%97%AD)
-# [002 설정 메뉴](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4)
-- [설정 메뉴](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4)
-- [프로필](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%ED%94%84%EB%A1%9C%ED%95%84)
-- [게임 관리](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EA%B2%8C%EC%9E%84-%EA%B4%80%EB%A6%AC)
-- [카테고리 관리](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EA%B4%80%EB%A6%AC)
-- [런쳐 설정](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EB%9F%B0%EC%B3%90-%EC%84%A4%EC%A0%95)
-- [윈도우 시작 시 자동실행](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EC%9C%88%EB%8F%84%EC%9A%B0-%EC%8B%9C%EC%9E%91-%EC%8B%9C-%EC%9E%90%EB%8F%99%EC%8B%A4%ED%96%89)
-- [자동 업데이트](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EC%9E%90%EB%8F%99-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
-- [테마 설정](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%ED%85%8C%EB%A7%88-%EC%84%A4%EC%A0%95)
-- [라이브러리 초기화](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EC%B4%88%EA%B8%B0%ED%99%94)
-- [모든 설정 초기화](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EB%AA%A8%EB%93%A0-%EC%84%A4%EC%A0%95-%EC%B4%88%EA%B8%B0%ED%99%94)
-- [프로그램 정보](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%A0%95%EB%B3%B4)
-- [로그아웃](https://github.com/ccs21/PiggyLauncher/wiki/002-%EC%84%A4%EC%A0%95-%EB%A9%94%EB%89%B4#%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
-# [003 게임의 등록](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D)
-- [게임 자동 등록 메뉴](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#%EA%B2%8C%EC%9E%84-%EC%9E%90%EB%8F%99-%EB%93%B1%EB%A1%9D-%EB%A9%94%EB%89%B4)
-- [스팀 게임 등록 방식](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#%EC%8A%A4%ED%8C%80-%EA%B2%8C%EC%9E%84-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EC%8B%9D)
-- [에픽 게임 등록 방식](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#%EC%97%90%ED%94%BD-%EA%B2%8C%EC%9E%84-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EC%8B%9D)
-- [GOG 등록 방식](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#gog-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EC%8B%9D)
-- [스토브 등록 방식](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#%EC%8A%A4%ED%86%A0%EB%B8%8C-%EB%93%B1%EB%A1%9D-%EB%B0%A9%EC%8B%9D)
-- [게임 수동 등록 메뉴](https://github.com/ccs21/PiggyLauncher/wiki/003-%EA%B2%8C%EC%9E%84%EC%9D%98-%EB%93%B1%EB%A1%9D#%EA%B2%8C%EC%9E%84-%EC%88%98%EB%8F%99-%EB%93%B1%EB%A1%9D-%EB%A9%94%EB%89%B4)
-# [004 에뮬레이터 설정](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95)
-- [에뮬레이터 설정하기](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-- [지원하는 에뮬레이터](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0)
-- [레트로아크 설정](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A0%88%ED%8A%B8%EB%A1%9C%EC%95%84%ED%81%AC-%EC%84%A4%EC%A0%95)
-- [코어 설치](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%BD%94%EC%96%B4-%EC%84%A4%EC%B9%98)
-- [바이오스 설치](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8A%A4-%EC%84%A4%EC%B9%98)
-- [게임 롬 복사](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EA%B2%8C%EC%9E%84-%EB%A1%AC-%EB%B3%B5%EC%82%AC)
-- [기타 설정](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EA%B8%B0%ED%83%80-%EC%84%A4%EC%A0%95)
-- [다른 에뮬레이터는?](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%8B%A4%EB%A5%B8-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%EB%8A%94)
-- [Piggy Launcher의 에뮬레이터 프론트엔드](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#piggy-launcher%EC%9D%98-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C)
-- [대표 코어 및 롬 폴더 설정](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%8C%80%ED%91%9C-%EC%BD%94%EC%96%B4-%EB%B0%8F-%EB%A1%AC-%ED%8F%B4%EB%8D%94-%EC%84%A4%EC%A0%95)
-- [PS3 의 경우](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#ps3-%EC%9D%98-%EA%B2%BD%EC%9A%B0)
-- [PS Vita의 경우](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#ps-vita%EC%9D%98-%EA%B2%BD%EC%9A%B0)
-- [카드 영역에서의 표시](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%B9%B4%EB%93%9C-%EC%98%81%EC%97%AD%EC%97%90%EC%84%9C%EC%9D%98-%ED%91%9C%EC%8B%9C)
-- [롬 리스트](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A1%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-- [롬 리스트 키보드 조작방법](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A1%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%ED%82%A4%EB%B3%B4%EB%93%9C-%EC%A1%B0%EC%9E%91%EB%B0%A9%EB%B2%95)
-- [롬 리스트 게임패드 조작 방법](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A1%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B2%8C%EC%9E%84%ED%8C%A8%EB%93%9C-%EC%A1%B0%EC%9E%91-%EB%B0%A9%EB%B2%95)
-- [롬 리스트 상단메뉴](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A1%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%81%EB%8B%A8%EB%A9%94%EB%89%B4)
-- [리스트 재생성](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%9E%AC%EC%83%9D%EC%84%B1)
-- [스크래퍼](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%8A%A4%ED%81%AC%EB%9E%98%ED%8D%BC)
-- [검색](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EA%B2%80%EC%83%89)
-- [롬 정보 수정](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EB%A1%AC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
-- [즐겨찾기](https://github.com/ccs21/PiggyLauncher/wiki/004-%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-%EC%84%A4%EC%A0%95#%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0)
-# [005 메인 화면 및 PC게임 설정](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95)
-- [썸네일 영역](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EC%8D%B8%EB%84%A4%EC%9D%BC-%EC%98%81%EC%97%AD)
-- [게임 상세 정보](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EA%B2%8C%EC%9E%84-%EC%83%81%EC%84%B8-%EC%A0%95%EB%B3%B4)
-- [게임 실행](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EA%B2%8C%EC%9E%84-%EC%8B%A4%ED%96%89)
-- [고급 설정](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EA%B3%A0%EA%B8%89-%EC%84%A4%EC%A0%95)
-- [배치 설정](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EB%B0%B0%EC%B9%98-%EC%84%A4%EC%A0%95)
-- [삭제](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EC%82%AD%EC%A0%9C)
-- [수정](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EC%88%98%EC%A0%95)
-- [카테고리 설정](https://github.com/ccs21/PiggyLauncher/wiki/005-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-%EB%B0%8F-PC%EA%B2%8C%EC%9E%84-%EC%84%A4%EC%A0%95#%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%84%A4%EC%A0%95)
-# [006 업데이트 메뉴](https://github.com/ccs21/PiggyLauncher/wiki/006-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%A9%94%EB%89%B4)
-- [업데이트](https://github.com/ccs21/PiggyLauncher/wiki/006-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%A9%94%EB%89%B4#%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+[외부 API 키 설정](API_SETUP) · [예제 실행 안내](https://github.com/ccs21/PiggyLauncher/blob/main/examples/README.md) · [전체 학습 길잡이](https://github.com/ccs21/PiggyLauncher/blob/main/docs/LEARNING_GUIDE.md)
+
+## 구현 범위
+
+로컬 암호 세션, 로그아웃, 공지 작성 CLI, SQLite 저장·백업, 페이지 조회와 클라이언트 영속 큐는 실행 가능한 예제다. Google OAuth는 PKCE/state·코드 교환 함수와 확장 절차를 제공한다. 완성된 Google 로그인 서비스, 공개 웹 관리자, 설치기 및 운영 서버는 포함하지 않는다.
+
+실습 API는 독립 규약이다. 실제 Qt 알림 연결은 5장의 확장 과제이며 공개 런처가 실습 서버에 자동 접속하지 않는다. 기본 주소는 루프백이고 HTTPS 설명에는 예약 예시 도메인을 사용한다.

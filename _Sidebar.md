@@ -1,6 +1,10 @@
-# 커피 한잔으로 응원 해 주세요
-[![kofi](https://github.com/user-attachments/assets/c5bc947c-4b52-4013-b432-f898bd6bea87)](https://smartstore.naver.com/retrogboy/products/11971195682)
+## Classic 학습 교재
 
-Piggy Launcher는 여러분의 응원과 후원으로 유지됩니다.
-
-후원금은 Piggy Launcher의 유지보수와 서버 운영 비용으로 사용 됩니다.
+- [01-환경과-HTTP](01-%ED%99%98%EA%B2%BD%EA%B3%BC-HTTP)
+- [02-로그인과-세션](02-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EA%B3%BC-%EC%84%B8%EC%85%98)
+- [03-공지와-큐](03-%EA%B3%B5%EC%A7%80%EC%99%80-%ED%81%90)
+- [04-업데이트-API](04-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-API)
+- [05-Qt와-연결](05-Qt%EC%99%80-%EC%97%B0%EA%B2%B0)
+- [06-백업과-운영](06-%EB%B0%B1%EC%97%85%EA%B3%BC-%EC%9A%B4%EC%98%81)
+- [API_SETUP](API_SETUP)
+- [Home](Home)
